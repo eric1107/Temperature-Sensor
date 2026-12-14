@@ -1,0 +1,165 @@
+{
+    "author": "ServerRoomMonitor",
+    "connections": [
+        [
+            "lcd1:VCC",
+            "esp:3V3",
+            "red",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:LED",
+            "esp:3V3",
+            "orange",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:SCK",
+            "esp:16",
+            "yellow",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:MOSI",
+            "esp:17",
+            "blue",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:MISO",
+            "esp:15",
+            "green",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:CS",
+            "esp:21",
+            "orange",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:D/C",
+            "esp:47",
+            "purple",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:RST",
+            "esp:48",
+            "gray",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:SDA",
+            "esp:8",
+            "cyan",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:SCL",
+            "esp:18",
+            "magenta",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "dht1:VCC",
+            "esp:3V3",
+            "red",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "dht1:SDA",
+            "esp:5",
+            "green",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:GND",
+            "esp:GND.4",
+            "black",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "dht1:GND",
+            "esp:GND.2",
+            "black",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "dht1:VCC",
+            "esp:3V3.1",
+            "red",
+            [
+                "v0"
+            ]
+        ],
+        [
+            "lcd1:VCC",
+            "esp:3V3.2",
+            "red",
+            [
+                "v0"
+            ]
+        ]
+    ],
+    "dependencies": {},
+    "editor": "wokwi",
+    "parts": [
+        {
+            "attrs": {
+                "flashSize": "16",
+                "psramSize": "8"
+            },
+            "id": "esp",
+            "left": -43.43,
+            "top": 9.42,
+            "type": "board-esp32-s3-devkitc-1"
+        },
+        {
+            "attrs": {},
+            "id": "lcd1",
+            "left": 306.82,
+            "top": -200.84,
+            "type": "board-ili9341-cap-touch"
+        },
+        {
+            "attrs": {
+                "humidity": "54",
+                "temperature": "23.5"
+            },
+            "id": "dht1",
+            "left": -180,
+            "top": -110,
+            "type": "wokwi-dht22"
+        }
+    ],
+    "version": 1
+}
